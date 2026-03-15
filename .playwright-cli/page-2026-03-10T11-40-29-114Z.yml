@@ -1,0 +1,163 @@
+- generic [ref=e7]:
+  - complementary [ref=e8]:
+    - button "Abrir menu" [ref=e9] [cursor=pointer]
+    - navigation [ref=e11]:
+      - link "Home" [ref=e12] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e13]
+      - link "Planejamento" [ref=e15] [cursor=pointer]:
+        - /url: /planejamento
+        - img [ref=e16]
+      - link "Controle Financeiro" [ref=e18] [cursor=pointer]:
+        - /url: /controle-financeiro
+        - img [ref=e19]
+      - link "Endividamento" [ref=e22] [cursor=pointer]:
+        - /url: /endividamento
+        - img [ref=e23]
+      - link "Metas Financeiras" [ref=e26] [cursor=pointer]:
+        - /url: /metas-financeiras
+        - img [ref=e27]
+      - link "Investimentos" [ref=e30] [cursor=pointer]:
+        - /url: /investimentos
+        - img [ref=e31]
+      - link "Lista de Compras" [ref=e33] [cursor=pointer]:
+        - /url: /lista-de-compras
+        - img [ref=e34]
+    - generic [ref=e36]:
+      - link "Extras" [ref=e37] [cursor=pointer]:
+        - /url: /extras
+        - img [ref=e38]
+      - link "Ajuda" [ref=e40] [cursor=pointer]:
+        - /url: /ajuda
+        - img [ref=e41]
+      - link "Configuracoes" [ref=e44] [cursor=pointer]:
+        - /url: /configuracoes
+        - img [ref=e45]
+  - complementary [ref=e48]:
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e51]: IP
+        - generic [ref=e52]:
+          - strong [ref=e53]: Iago Passos
+          - button "Sair da conta" [ref=e54] [cursor=pointer]:
+            - img [ref=e55]
+            - generic [ref=e58]: Sair da conta
+      - button [ref=e59] [cursor=pointer]:
+        - img [ref=e60]
+    - navigation [ref=e62]:
+      - link "Home" [ref=e63] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e65]
+        - generic [ref=e67]: Home
+      - link "Planejamento" [ref=e68] [cursor=pointer]:
+        - /url: /planejamento
+        - img [ref=e70]
+        - generic [ref=e72]: Planejamento
+      - link "Controle Financeiro" [ref=e73] [cursor=pointer]:
+        - /url: /controle-financeiro
+        - img [ref=e75]
+        - generic [ref=e78]: Controle Financeiro
+      - link "Endividamento" [ref=e79] [cursor=pointer]:
+        - /url: /endividamento
+        - img [ref=e81]
+        - generic [ref=e84]: Endividamento
+      - link "Metas Financeiras" [ref=e85] [cursor=pointer]:
+        - /url: /metas-financeiras
+        - img [ref=e87]
+        - generic [ref=e90]: Metas Financeiras
+      - link "Investimentos" [ref=e91] [cursor=pointer]:
+        - /url: /investimentos
+        - img [ref=e93]
+        - generic [ref=e95]: Investimentos
+      - link "Lista de Compras" [ref=e96] [cursor=pointer]:
+        - /url: /lista-de-compras
+        - img [ref=e98]
+        - generic [ref=e100]: Lista de Compras
+    - generic [ref=e101]:
+      - link "Extras" [ref=e102] [cursor=pointer]:
+        - /url: /extras
+        - img [ref=e104]
+        - generic [ref=e106]: Extras
+      - link "Ajuda" [ref=e107] [cursor=pointer]:
+        - /url: /ajuda
+        - img [ref=e109]
+        - generic [ref=e112]: Ajuda
+      - link "Configuracoes" [ref=e113] [cursor=pointer]:
+        - /url: /configuracoes
+        - img [ref=e115]
+        - generic [ref=e118]: Configuracoes
+  - generic [ref=e119]:
+    - banner [ref=e415]:
+      - generic [ref=e417]: Iago Passos
+      - generic [ref=e418]:
+        - combobox [ref=e419]:
+          - option "Consolidado" [selected]
+          - option "Iago Passos"
+        - generic [ref=e420]: Atualizado
+        - button "Adicionar" [ref=e421] [cursor=pointer]
+    - main [ref=e120]:
+      - generic [ref=e422]:
+        - generic [ref=e423]:
+          - generic [ref=e425]:
+            - img [ref=e427]
+            - generic [ref=e430]:
+              - paragraph [ref=e431]: Receitas
+              - heading "Entradas previstas e recebidas" [level=1] [ref=e432]
+              - paragraph [ref=e433]: Lance origem, valor, data prevista e marque quando o dinheiro cair.
+          - navigation [ref=e436]:
+            - link "Gerais" [ref=e437] [cursor=pointer]:
+              - /url: /dashboard
+            - link "Ganhos" [ref=e438] [cursor=pointer]:
+              - /url: /receitas
+            - link "Fixas" [ref=e439] [cursor=pointer]:
+              - /url: /fixas
+            - link "Variaveis" [ref=e440] [cursor=pointer]:
+              - /url: /variaveis
+            - link "Dividas" [ref=e441] [cursor=pointer]:
+              - /url: /dividas
+            - link "Economias" [ref=e442] [cursor=pointer]:
+              - /url: /metas
+        - generic [ref=e443]:
+          - generic [ref=e445]:
+            - heading "Nova receita" [level=2] [ref=e446]
+            - paragraph [ref=e447]: Cadastro rapido sem perder o contexto
+          - generic [ref=e448]:
+            - generic [ref=e449]:
+              - generic [ref=e450]:
+                - generic [ref=e451]: Origem
+                - textbox "Origem" [ref=e452]:
+                  - /placeholder: Salario, venda, freela
+              - generic [ref=e453]:
+                - generic [ref=e454]: Valor
+                - textbox "Valor" [ref=e455]:
+                  - /placeholder: 0,00
+              - generic [ref=e456]:
+                - generic [ref=e457]: Data prevista
+                - textbox "Data prevista" [ref=e458]: 2026-03-10
+              - generic [ref=e459]:
+                - generic [ref=e460]: Categoria
+                - combobox "Categoria" [ref=e461]:
+                  - option "Sem categoria" [selected]
+                  - option "Freelance"
+                  - option "Investimentos"
+                  - option "Outras entradas"
+                  - option "Reembolsos"
+                  - option "Salario"
+              - generic [ref=e462]:
+                - generic [ref=e463]: Pessoa
+                - combobox "Pessoa" [ref=e464]:
+                  - option "Sem responsavel" [selected]
+                  - option "Iago Passos"
+              - generic [ref=e465]:
+                - generic [ref=e466]: Observacoes
+                - textbox "Observacoes" [ref=e467]:
+                  - /placeholder: Opcional
+            - button "Salvar receita" [ref=e468] [cursor=pointer]
+        - generic [ref=e469]:
+          - generic [ref=e471]:
+            - heading "Fila de receitas" [level=2] [ref=e472]
+            - paragraph [ref=e473]: Previsto, recebido ou atrasado automaticamente
+          - generic [ref=e474]:
+            - strong [ref=e475]: Nenhuma receita registrada
+            - paragraph [ref=e476]: As proximas entradas aparecem aqui com status automatico.
+  - button "+" [ref=e239] [cursor=pointer]

@@ -1,0 +1,24 @@
+- generic [ref=e5]:
+  - generic [ref=e6]: Onboarding minimo
+  - heading "Deixe a base pronta para o uso diario." [level=1] [ref=e7]
+  - paragraph [ref=e8]: Um nome de lar, moeda e pessoa principal bastam para liberar o sistema.
+  - generic [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]: Nome do lar ou conta
+      - textbox "Nome do lar ou conta" [ref=e12]: Iago Passos
+    - generic [ref=e13]:
+      - generic [ref=e14]: Moeda
+      - combobox "Moeda" [ref=e15]:
+        - option "BRL" [selected]
+        - option "USD"
+        - option "EUR"
+    - generic [ref=e16]:
+      - generic [ref=e17]: Locale
+      - combobox "Locale" [ref=e18]:
+        - option "pt-BR" [selected]
+        - option "en-US"
+        - option "es-AR"
+    - generic [ref=e19]:
+      - generic [ref=e20]: Pessoa principal
+      - textbox "Pessoa principal" [ref=e21]: Iago Passos
+    - button "Entrar no produto" [ref=e22] [cursor=pointer]

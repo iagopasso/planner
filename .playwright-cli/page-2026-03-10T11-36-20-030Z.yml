@@ -1,0 +1,179 @@
+- generic [ref=e7]:
+  - complementary [ref=e8]:
+    - button "Abrir menu" [ref=e9] [cursor=pointer]
+    - navigation [ref=e11]:
+      - link "Home" [ref=e12] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e13]
+      - link "Planejamento" [ref=e15] [cursor=pointer]:
+        - /url: /planejamento
+        - img [ref=e16]
+      - link "Controle Financeiro" [ref=e18] [cursor=pointer]:
+        - /url: /controle-financeiro
+        - img [ref=e19]
+      - link "Endividamento" [ref=e22] [cursor=pointer]:
+        - /url: /endividamento
+        - img [ref=e23]
+      - link "Metas Financeiras" [ref=e26] [cursor=pointer]:
+        - /url: /metas-financeiras
+        - img [ref=e27]
+      - link "Investimentos" [ref=e30] [cursor=pointer]:
+        - /url: /investimentos
+        - img [ref=e31]
+      - link "Lista de Compras" [ref=e33] [cursor=pointer]:
+        - /url: /lista-de-compras
+        - img [ref=e34]
+    - generic [ref=e36]:
+      - link "Extras" [ref=e37] [cursor=pointer]:
+        - /url: /extras
+        - img [ref=e38]
+      - link "Ajuda" [ref=e40] [cursor=pointer]:
+        - /url: /ajuda
+        - img [ref=e41]
+      - link "Configuracoes" [ref=e44] [cursor=pointer]:
+        - /url: /configuracoes
+        - img [ref=e45]
+  - complementary [ref=e48]:
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e51]: IP
+        - generic [ref=e52]:
+          - strong [ref=e53]: Iago Passos
+          - button "Sair da conta" [ref=e54] [cursor=pointer]:
+            - img [ref=e55]
+            - generic [ref=e58]: Sair da conta
+      - button [ref=e59] [cursor=pointer]:
+        - img [ref=e60]
+    - navigation [ref=e62]:
+      - link "Home" [ref=e63] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e65]
+        - generic [ref=e67]: Home
+      - link "Planejamento" [ref=e68] [cursor=pointer]:
+        - /url: /planejamento
+        - img [ref=e70]
+        - generic [ref=e72]: Planejamento
+      - link "Controle Financeiro" [ref=e73] [cursor=pointer]:
+        - /url: /controle-financeiro
+        - img [ref=e75]
+        - generic [ref=e78]: Controle Financeiro
+      - link "Endividamento" [ref=e79] [cursor=pointer]:
+        - /url: /endividamento
+        - img [ref=e81]
+        - generic [ref=e84]: Endividamento
+      - link "Metas Financeiras" [ref=e85] [cursor=pointer]:
+        - /url: /metas-financeiras
+        - img [ref=e87]
+        - generic [ref=e90]: Metas Financeiras
+      - link "Investimentos" [ref=e91] [cursor=pointer]:
+        - /url: /investimentos
+        - img [ref=e93]
+        - generic [ref=e95]: Investimentos
+      - link "Lista de Compras" [ref=e96] [cursor=pointer]:
+        - /url: /lista-de-compras
+        - img [ref=e98]
+        - generic [ref=e100]: Lista de Compras
+    - generic [ref=e101]:
+      - link "Extras" [ref=e102] [cursor=pointer]:
+        - /url: /extras
+        - img [ref=e104]
+        - generic [ref=e106]: Extras
+      - link "Ajuda" [ref=e107] [cursor=pointer]:
+        - /url: /ajuda
+        - img [ref=e109]
+        - generic [ref=e112]: Ajuda
+      - link "Configuracoes" [ref=e113] [cursor=pointer]:
+        - /url: /configuracoes
+        - img [ref=e115]
+        - generic [ref=e118]: Configuracoes
+  - main [ref=e120]:
+    - generic [ref=e121]:
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - heading "Oi, Iago Passos!" [level=1] [ref=e124]
+          - paragraph [ref=e125]: março de 2026
+        - button "Gradiente:" [pressed] [ref=e126] [cursor=pointer]:
+          - generic [ref=e127]: "Gradiente:"
+      - generic [ref=e130]:
+        - button "Slide anterior" [ref=e131] [cursor=pointer]: <
+        - generic [ref=e132]:
+          - generic [ref=e133]:
+            - generic [ref=e134]: SOBROU PRA MIM
+            - heading "Crie um plano para fazer o dinheiro sobrar todo mes!" [level=2] [ref=e135]
+            - button "EU QUERO!" [ref=e136] [cursor=pointer]
+          - generic [ref=e137]:
+            - generic [ref=e139]:
+              - generic [ref=e140]: Fase 1
+              - generic [ref=e141]:
+                - generic [ref=e142]: despesas
+                - generic [ref=e143]: reserva
+                - generic [ref=e144]: patrimonio
+            - generic [ref=e146]: Fase 1
+            - generic [ref=e147]: o seu dinheiro sobrando todos os meses do ano
+        - button "Proximo slide" [ref=e149] [cursor=pointer]: ">"
+      - generic [ref=e150]:
+        - article [ref=e151]:
+          - generic [ref=e152]: Ganhos
+          - strong [ref=e153]: R$ 0,00
+        - article [ref=e154]:
+          - generic [ref=e155]: Saidas
+          - strong [ref=e156]: R$ 0,00
+        - article [ref=e157]:
+          - generic [ref=e158]: Saldo do mes
+          - strong [ref=e159]: R$ 0,00
+        - article [ref=e160]:
+          - generic [ref=e161]: Economizando ha
+          - strong [ref=e162]: 0 meses
+      - generic [ref=e163]:
+        - generic [ref=e164]:
+          - heading "Aprenda a usar" [level=2] [ref=e166]
+          - button "primeiros passos 04:50" [ref=e167] [cursor=pointer]:
+            - generic [ref=e175]:
+              - strong [ref=e176]: primeiros
+              - generic [ref=e177]: passos
+            - generic [ref=e178]:
+              - img [ref=e180]
+              - generic [ref=e182]: 04:50
+          - heading "Veja mais" [level=3] [ref=e185]
+          - generic [ref=e186]:
+            - button "ferramentas fixos, variaveis e dividas" [ref=e187] [cursor=pointer]:
+              - generic [ref=e188]: ferramentas
+              - strong [ref=e189]: fixos, variaveis e dividas
+            - button "ferramentas economias, metas e investindo" [ref=e191] [cursor=pointer]:
+              - generic [ref=e192]: ferramentas
+              - strong [ref=e193]: economias, metas e investindo
+            - button "ferramentas lista de compras" [ref=e195] [cursor=pointer]:
+              - generic [ref=e196]: ferramentas
+              - strong [ref=e197]: lista de compras
+        - generic [ref=e199]:
+          - heading "Resumo do mes" [level=2] [ref=e201]
+          - generic [ref=e202]:
+            - button "Adicionar ganho" [ref=e203] [cursor=pointer]:
+              - img [ref=e204]
+              - generic [ref=e206]: Adicionar ganho
+            - button "Adicionar despesa" [ref=e207] [cursor=pointer]:
+              - img [ref=e208]
+              - generic [ref=e210]: Adicionar despesa
+            - button "Adicionar divida" [ref=e211] [cursor=pointer]:
+              - img [ref=e212]
+              - generic [ref=e214]: Adicionar divida
+            - button "Adicionar economia" [ref=e215] [cursor=pointer]:
+              - img [ref=e216]
+              - generic [ref=e218]: Adicionar economia
+          - generic [ref=e219]:
+            - generic [ref=e220]:
+              - generic [ref=e221]: Fixos
+              - strong [ref=e223]: R$ 0,00
+            - generic [ref=e224]:
+              - generic [ref=e225]: Variaveis
+              - strong [ref=e227]: R$ 0,00
+            - generic [ref=e228]:
+              - generic [ref=e229]: Dividas
+              - strong [ref=e231]: R$ 0,00
+            - generic [ref=e232]:
+              - generic [ref=e233]: Economias
+              - strong [ref=e235]: R$ 0,00
+          - article [ref=e236]:
+            - generic [ref=e237]: i
+            - paragraph [ref=e238]: "Dica: registre uma economia no mes para acompanhar sua reserva."
+  - button "+" [ref=e239] [cursor=pointer]

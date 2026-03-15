@@ -1,0 +1,215 @@
+- generic [ref=e30]:
+  - complementary [ref=e31]:
+    - generic [ref=e33]: M
+    - navigation [ref=e34]:
+      - link "Dashboard" [ref=e35] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e37]
+      - link "Receitas" [ref=e39] [cursor=pointer]:
+        - /url: /receitas
+        - img [ref=e41]
+      - link "Fixas" [ref=e44] [cursor=pointer]:
+        - /url: /fixas
+        - img [ref=e46]
+      - link "Variaveis" [ref=e48] [cursor=pointer]:
+        - /url: /variaveis
+        - img [ref=e50]
+      - link "Parcelamentos" [ref=e52] [cursor=pointer]:
+        - /url: /parcelamentos
+        - img [ref=e54]
+      - link "Cartoes" [ref=e56] [cursor=pointer]:
+        - /url: /cartoes
+        - img [ref=e58]
+      - link "Dividas" [ref=e61] [cursor=pointer]:
+        - /url: /dividas
+        - img [ref=e63]
+      - link "Metas" [ref=e65] [cursor=pointer]:
+        - /url: /metas
+        - img [ref=e67]
+      - link "Limites" [ref=e70] [cursor=pointer]:
+        - /url: /limites
+        - img [ref=e72]
+      - link "Calendario" [ref=e74] [cursor=pointer]:
+        - /url: /calendario
+        - img [ref=e76]
+      - link "Relatorios" [ref=e79] [cursor=pointer]:
+        - /url: /relatorios
+        - img [ref=e81]
+      - link "Alertas" [ref=e83] [cursor=pointer]:
+        - /url: /alertas
+        - img [ref=e85]
+      - link "Pessoas" [ref=e87] [cursor=pointer]:
+        - /url: /pessoas
+        - img [ref=e89]
+      - link "Configuracoes" [ref=e92] [cursor=pointer]:
+        - /url: /configuracoes
+        - img [ref=e94]
+    - generic [ref=e97]:
+      - link "Configuracoes" [ref=e98] [cursor=pointer]:
+        - /url: /configuracoes
+        - img [ref=e99]
+      - button "Ajuda" [ref=e102] [cursor=pointer]:
+        - img [ref=e103]
+      - button "Sair" [ref=e106] [cursor=pointer]:
+        - img [ref=e107]
+  - generic [ref=e110]:
+    - banner [ref=e111]:
+      - generic [ref=e113]: Planejamento de Carol
+      - generic [ref=e114]:
+        - combobox [ref=e115]:
+          - option "Consolidado" [selected]
+          - option "Carol"
+        - generic [ref=e116]: Atualizado
+        - button "Adicionar" [ref=e117] [cursor=pointer]
+    - main [ref=e118]:
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - generic [ref=e122]:
+            - img [ref=e124]
+            - generic [ref=e126]:
+              - paragraph [ref=e127]: Panorama
+              - heading "Visao Mensal" [level=1] [ref=e128]
+              - paragraph [ref=e129]: Resumo geral, indicadores do mes e atalhos para acompanhar ganhos, gastos, dividas e economias.
+          - navigation [ref=e132]:
+            - link "Gerais" [ref=e133] [cursor=pointer]:
+              - /url: /dashboard
+            - link "Ganhos" [ref=e134] [cursor=pointer]:
+              - /url: /receitas
+            - link "Fixas" [ref=e135] [cursor=pointer]:
+              - /url: /fixas
+            - link "Variaveis" [ref=e136] [cursor=pointer]:
+              - /url: /variaveis
+            - link "Dividas" [ref=e137] [cursor=pointer]:
+              - /url: /dividas
+            - link "Economias" [ref=e138] [cursor=pointer]:
+              - /url: /metas
+        - generic [ref=e139]:
+          - generic [ref=e140]:
+            - generic [ref=e141]:
+              - generic [ref=e142]: C
+              - generic [ref=e143]:
+                - paragraph [ref=e144]: Oi, Carol!
+                - text: março de 2026
+            - button "Lancamento rapido" [ref=e145] [cursor=pointer]
+          - generic [ref=e146]:
+            - generic [ref=e147]:
+              - generic [ref=e148]: Conheca o MDO
+              - heading "Um painel unico para ganhos, gastos e proximos passos." [level=2] [ref=e149]
+            - paragraph [ref=e150]: Aprenda as principais funcoes e saiba como operar o app com leitura imediata do caixa e dos proximos movimentos.
+          - generic [ref=e151]:
+            - generic [ref=e152]:
+              - generic [ref=e153]: Saldo atual
+              - strong [ref=e154]: R$ 6.760,00
+            - generic [ref=e155]:
+              - generic [ref=e156]: A vencer
+              - strong [ref=e157]: "1"
+            - generic [ref=e158]:
+              - generic [ref=e159]: Atrasos
+              - strong [ref=e160]: "0"
+        - generic [ref=e161]:
+          - article [ref=e162]:
+            - generic [ref=e163]: Ganhos
+            - strong [ref=e164]: R$ 8.500,00
+            - generic [ref=e165]: Entradas realizadas
+          - article [ref=e166]:
+            - generic [ref=e167]: Despesas
+            - strong [ref=e168]: R$ 1.740,00
+            - generic [ref=e169]: Pagamentos feitos
+          - article [ref=e170]:
+            - generic [ref=e171]: Saldo do mes
+            - strong [ref=e172]: R$ 3.760,00
+            - generic [ref=e173]: Projecao atual
+          - article [ref=e174]:
+            - generic [ref=e175]: Economizando ha
+            - strong [ref=e176]: 1 mes
+            - generic [ref=e177]: Saldo positivo seguido
+        - generic [ref=e178]:
+          - generic [ref=e179]:
+            - generic [ref=e180]:
+              - generic [ref=e181]:
+                - heading "Resumo do mes" [level=3] [ref=e182]
+                - paragraph [ref=e183]: Atalhos essenciais para deixar o painel populado.
+              - generic [ref=e184]: 100%
+            - generic [ref=e185]:
+              - button "x Adicionar ganho" [ref=e186] [cursor=pointer]:
+                - generic [ref=e187]: x
+                - generic [ref=e188]: Adicionar ganho
+              - button "x Adicionar despesa" [ref=e189] [cursor=pointer]:
+                - generic [ref=e190]: x
+                - generic [ref=e191]: Adicionar despesa
+              - button "x Adicionar divida" [ref=e192] [cursor=pointer]:
+                - generic [ref=e193]: x
+                - generic [ref=e194]: Adicionar divida
+              - button "x Adicionar economia" [ref=e195] [cursor=pointer]:
+                - generic [ref=e196]: x
+                - generic [ref=e197]: Adicionar economia
+            - generic [ref=e198]:
+              - generic [ref=e199]:
+                - text: Fluxo
+                - strong [ref=e200]: R$ 3.760,00
+              - generic [ref=e204]: R$ 1.740,00 pagos no periodo
+          - generic [ref=e205]:
+            - generic [ref=e206]:
+              - generic [ref=e207]:
+                - heading "Proximas atualizacoes" [level=3] [ref=e208]
+                - paragraph [ref=e209]: Alertas e pontos de atencao em uma fila unica.
+              - generic [ref=e210]: ok
+            - generic [ref=e211]:
+              - article [ref=e212]:
+                - generic [ref=e214]:
+                  - strong [ref=e215]: Ferramentas de analise ligadas
+                  - paragraph [ref=e216]: Continue registrando ganhos e gastos para preencher sua visao mensal.
+              - article [ref=e217]:
+                - generic [ref=e219]:
+                  - strong [ref=e220]: Novo resumo pronto
+                  - paragraph [ref=e221]: O painel fica mais preciso quando voce marca recebimentos e pagamentos.
+              - article [ref=e222]:
+                - generic [ref=e224]:
+                  - strong [ref=e225]: Planejador ativo
+                  - paragraph [ref=e226]: Crie metas e limites para personalizar o seu espaco de controle.
+            - generic [ref=e227]:
+              - article [ref=e228]:
+                - generic [ref=e229]:
+                  - strong [ref=e230]: Aluguel
+                  - paragraph [ref=e231]: 10 de mar.
+                - strong [ref=e232]: R$ 2.100,00
+              - article [ref=e233]:
+                - generic [ref=e234]:
+                  - strong [ref=e235]: Aluguel
+                  - paragraph [ref=e236]: 10 de abr.
+                - strong [ref=e237]: R$ 2.100,00
+              - article [ref=e238]:
+                - generic [ref=e239]:
+                  - strong [ref=e240]: Aluguel
+                  - paragraph [ref=e241]: 10 de mai.
+                - strong [ref=e242]: R$ 2.100,00
+              - article [ref=e243]:
+                - generic [ref=e244]:
+                  - strong [ref=e245]: Aluguel
+                  - paragraph [ref=e246]: 10 de jun.
+                - strong [ref=e247]: R$ 2.100,00
+              - article [ref=e248]:
+                - generic [ref=e249]:
+                  - strong [ref=e250]: Aluguel
+                  - paragraph [ref=e251]: 10 de jul.
+                - strong [ref=e252]: R$ 2.100,00
+        - generic [ref=e253]:
+          - generic [ref=e254]:
+            - generic [ref=e256]:
+              - heading "Cartoes" [level=3] [ref=e257]
+              - paragraph [ref=e258]: Limite vivo e proxima fatura.
+            - article [ref=e260]:
+              - generic [ref=e261]:
+                - strong [ref=e262]: Cartao Platinum
+                - generic [ref=e263]: R$ 8.400,00 livre
+              - generic [ref=e266]: Proxima fatura 20 de mar.
+          - generic [ref=e267]:
+            - generic [ref=e269]:
+              - heading "Metas" [level=3] [ref=e270]
+              - paragraph [ref=e271]: Progresso e sugestao de aporte.
+            - article [ref=e273]:
+              - generic [ref=e274]:
+                - strong [ref=e275]: Reserva de emergencia
+                - generic [ref=e276]: 17%
+              - generic [ref=e279]: R$ 2.500,00 de R$ 15.000,00
+  - button "+" [ref=e280] [cursor=pointer]

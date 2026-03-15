@@ -1,0 +1,177 @@
+- generic [ref=e61]:
+  - complementary [ref=e62]:
+    - button "Abrir menu" [ref=e63] [cursor=pointer]
+    - navigation [ref=e65]:
+      - link "Home" [ref=e66] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e67]
+      - link "Planejamento" [ref=e69] [cursor=pointer]:
+        - /url: /planejamento
+        - img [ref=e70]
+      - link "Controle Financeiro" [ref=e72] [cursor=pointer]:
+        - /url: /controle-financeiro
+        - img [ref=e73]
+      - link "Endividamento" [ref=e76] [cursor=pointer]:
+        - /url: /endividamento
+        - img [ref=e77]
+      - link "Metas Financeiras" [ref=e80] [cursor=pointer]:
+        - /url: /metas-financeiras
+        - img [ref=e81]
+      - link "Investimentos" [ref=e84] [cursor=pointer]:
+        - /url: /investimentos
+        - img [ref=e85]
+      - link "Lista de Compras" [ref=e87] [cursor=pointer]:
+        - /url: /lista-de-compras
+        - img [ref=e88]
+    - generic [ref=e90]:
+      - link "Extras" [ref=e91] [cursor=pointer]:
+        - /url: /extras
+        - img [ref=e92]
+      - link "Ajuda" [ref=e94] [cursor=pointer]:
+        - /url: /ajuda
+        - img [ref=e95]
+      - link "Configuracoes" [ref=e98] [cursor=pointer]:
+        - /url: /configuracoes
+        - img [ref=e99]
+  - complementary [ref=e102]:
+    - generic [ref=e103]:
+      - generic [ref=e104]:
+        - generic [ref=e105]: VQ
+        - generic [ref=e106]:
+          - strong [ref=e107]: Visual QA
+          - button "Sair da conta" [ref=e108] [cursor=pointer]:
+            - img [ref=e109]
+            - generic [ref=e112]: Sair da conta
+      - button [ref=e113] [cursor=pointer]:
+        - img [ref=e114]
+    - navigation [ref=e116]:
+      - link "Home" [ref=e117] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e119]
+        - generic [ref=e121]: Home
+      - link "Planejamento" [ref=e122] [cursor=pointer]:
+        - /url: /planejamento
+        - img [ref=e124]
+        - generic [ref=e126]: Planejamento
+      - link "Controle Financeiro" [ref=e127] [cursor=pointer]:
+        - /url: /controle-financeiro
+        - img [ref=e129]
+        - generic [ref=e132]: Controle Financeiro
+      - link "Endividamento" [ref=e133] [cursor=pointer]:
+        - /url: /endividamento
+        - img [ref=e135]
+        - generic [ref=e138]: Endividamento
+      - link "Metas Financeiras" [ref=e139] [cursor=pointer]:
+        - /url: /metas-financeiras
+        - img [ref=e141]
+        - generic [ref=e144]: Metas Financeiras
+      - link "Investimentos" [ref=e145] [cursor=pointer]:
+        - /url: /investimentos
+        - img [ref=e147]
+        - generic [ref=e149]: Investimentos
+      - link "Lista de Compras" [ref=e150] [cursor=pointer]:
+        - /url: /lista-de-compras
+        - img [ref=e152]
+        - generic [ref=e154]: Lista de Compras
+    - generic [ref=e155]:
+      - link "Extras" [ref=e156] [cursor=pointer]:
+        - /url: /extras
+        - img [ref=e158]
+        - generic [ref=e160]: Extras
+      - link "Ajuda" [ref=e161] [cursor=pointer]:
+        - /url: /ajuda
+        - img [ref=e163]
+        - generic [ref=e166]: Ajuda
+      - link "Configuracoes" [ref=e167] [cursor=pointer]:
+        - /url: /configuracoes
+        - img [ref=e169]
+        - generic [ref=e172]: Configuracoes
+  - main [ref=e174]:
+    - generic [ref=e175]:
+      - generic [ref=e176]:
+        - heading "Controle Financeiro de Visual QA" [level=1] [ref=e177]:
+          - strong [ref=e178]: Controle Financeiro
+          - text: de Visual QA
+        - generic [ref=e179]:
+          - button [ref=e180] [cursor=pointer]:
+            - img [ref=e181]
+          - button [ref=e184] [cursor=pointer]:
+            - img [ref=e185]
+          - generic [ref=e187]:
+            - generic [ref=e188]: Mar/26
+            - generic [ref=e189]: ▾
+            - textbox "Mar/26" [ref=e190]: 2026-03
+      - generic [ref=e191]:
+        - button "Gerais" [ref=e192] [cursor=pointer]
+        - button "Ganhos" [ref=e193] [cursor=pointer]
+        - button "Fixas" [ref=e194] [cursor=pointer]
+        - button "Variaveis" [ref=e195] [cursor=pointer]
+        - button "Dividas" [ref=e196] [cursor=pointer]
+        - button "Economias" [ref=e197] [cursor=pointer]
+      - generic [ref=e198]:
+        - generic [ref=e199]:
+          - heading "Ganhos" [level=2] [ref=e284]
+          - generic [ref=e201]:
+            - button "Editar colunas" [ref=e285] [cursor=pointer]:
+              - img [ref=e207]
+            - button "Filtrar por" [ref=e287] [cursor=pointer]:
+              - img [ref=e288]
+              - generic [ref=e290]: Filtrar por
+        - table [ref=e292]:
+          - rowgroup [ref=e293]:
+            - row "Descricao Recebido em Valor Status Corresponde Conta Bancaria Anotacao" [ref=e294]:
+              - columnheader [ref=e295]:
+                - checkbox [ref=e296]
+              - columnheader "Descricao" [ref=e297]:
+                - generic [ref=e298]:
+                  - img [ref=e299]
+                  - generic [ref=e302]: Descricao
+              - columnheader "Recebido em" [ref=e303]:
+                - generic [ref=e304]:
+                  - img [ref=e305]
+                  - generic [ref=e307]: Recebido em
+              - columnheader "Valor" [ref=e308]:
+                - generic [ref=e309]:
+                  - img [ref=e310]
+                  - generic [ref=e313]: Valor
+              - columnheader "Status" [ref=e314]:
+                - generic [ref=e315]:
+                  - img [ref=e316]
+                  - generic [ref=e318]: Status
+              - columnheader "Corresponde" [ref=e319]:
+                - generic [ref=e320]:
+                  - img [ref=e321]
+                  - generic [ref=e324]: Corresponde
+              - columnheader "Conta Bancaria" [ref=e325]:
+                - generic [ref=e326]:
+                  - img [ref=e327]
+                  - generic [ref=e329]: Conta Bancaria
+              - columnheader "Anotacao" [ref=e330]:
+                - generic [ref=e331]:
+                  - img [ref=e332]
+                  - generic [ref=e335]: Anotacao
+          - rowgroup [ref=e336]:
+            - row "Teste renda 11/03/2026 R$ 10.000,00 A receber - - -" [ref=e337]:
+              - cell [ref=e338]:
+                - checkbox [ref=e339]
+              - cell "Teste renda" [ref=e340]:
+                - generic [ref=e342]: Teste renda
+              - cell "11/03/2026" [ref=e343] [cursor=pointer]
+              - cell "R$ 10.000,00" [ref=e344] [cursor=pointer]
+              - cell "A receber" [ref=e345] [cursor=pointer]:
+                - combobox [active] [ref=e362]:
+                  - option "Recebido"
+                  - option "A receber" [selected]
+              - cell "-" [ref=e347] [cursor=pointer]
+              - cell "-" [ref=e348] [cursor=pointer]
+              - cell "-" [ref=e349] [cursor=pointer]
+      - generic [ref=e350]:
+        - article [ref=e351]:
+          - strong [ref=e352]: Total em Ganhos
+          - generic [ref=e353]: R$ 10.000,00
+        - article [ref=e354]:
+          - strong [ref=e356]: Recebido
+          - generic [ref=e357]: R$ 0,00
+        - article [ref=e358]:
+          - strong [ref=e360]: A receber
+          - generic [ref=e361]: R$ 10.000,00

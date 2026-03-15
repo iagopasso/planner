@@ -1,0 +1,15 @@
+{
+  "cookies": [
+    {
+      "name": "planner_session",
+      "value": "3739a70567a16e398793059bdcd3fa06f8711cd87c07a4fc5bd784d750d6f942",
+      "domain": "127.0.0.1",
+      "path": "/",
+      "expires": 1775760900,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

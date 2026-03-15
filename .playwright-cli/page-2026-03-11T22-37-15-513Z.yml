@@ -1,0 +1,126 @@
+- generic [ref=e30]:
+  - complementary [ref=e31]:
+    - button "Abrir menu" [ref=e32] [cursor=pointer]
+    - navigation [ref=e34]:
+      - link "Home" [ref=e35] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e36]
+      - link "Planejamento" [ref=e38] [cursor=pointer]:
+        - /url: /planejamento
+        - img [ref=e39]
+      - link "Controle Financeiro" [ref=e41] [cursor=pointer]:
+        - /url: /controle-financeiro
+        - img [ref=e42]
+      - link "Endividamento" [ref=e45] [cursor=pointer]:
+        - /url: /endividamento
+        - img [ref=e46]
+      - link "Metas Financeiras" [ref=e49] [cursor=pointer]:
+        - /url: /metas-financeiras
+        - img [ref=e50]
+      - link "Investimentos" [ref=e53] [cursor=pointer]:
+        - /url: /investimentos
+        - img [ref=e54]
+      - link "Lista de Compras" [ref=e56] [cursor=pointer]:
+        - /url: /lista-de-compras
+        - img [ref=e57]
+    - generic [ref=e59]:
+      - link "Extras" [ref=e60] [cursor=pointer]:
+        - /url: /extras
+        - img [ref=e61]
+      - link "Ajuda" [ref=e63] [cursor=pointer]:
+        - /url: /ajuda
+        - img [ref=e64]
+      - link "Configuracoes" [ref=e67] [cursor=pointer]:
+        - /url: /configuracoes
+        - img [ref=e68]
+  - complementary [ref=e71]:
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - generic [ref=e74]: VQ
+        - generic [ref=e75]:
+          - strong [ref=e76]: Visual QA
+          - button "Sair da conta" [ref=e77] [cursor=pointer]:
+            - img [ref=e78]
+            - generic [ref=e81]: Sair da conta
+      - button [ref=e82] [cursor=pointer]:
+        - img [ref=e83]
+    - navigation [ref=e85]:
+      - link "Home" [ref=e86] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e88]
+        - generic [ref=e90]: Home
+      - link "Planejamento" [ref=e91] [cursor=pointer]:
+        - /url: /planejamento
+        - img [ref=e93]
+        - generic [ref=e95]: Planejamento
+      - link "Controle Financeiro" [ref=e96] [cursor=pointer]:
+        - /url: /controle-financeiro
+        - img [ref=e98]
+        - generic [ref=e101]: Controle Financeiro
+      - link "Endividamento" [ref=e102] [cursor=pointer]:
+        - /url: /endividamento
+        - img [ref=e104]
+        - generic [ref=e107]: Endividamento
+      - link "Metas Financeiras" [ref=e108] [cursor=pointer]:
+        - /url: /metas-financeiras
+        - img [ref=e110]
+        - generic [ref=e113]: Metas Financeiras
+      - link "Investimentos" [ref=e114] [cursor=pointer]:
+        - /url: /investimentos
+        - img [ref=e116]
+        - generic [ref=e118]: Investimentos
+      - link "Lista de Compras" [ref=e119] [cursor=pointer]:
+        - /url: /lista-de-compras
+        - img [ref=e121]
+        - generic [ref=e123]: Lista de Compras
+    - generic [ref=e124]:
+      - link "Extras" [ref=e125] [cursor=pointer]:
+        - /url: /extras
+        - img [ref=e127]
+        - generic [ref=e129]: Extras
+      - link "Ajuda" [ref=e130] [cursor=pointer]:
+        - /url: /ajuda
+        - img [ref=e132]
+        - generic [ref=e135]: Ajuda
+      - link "Configuracoes" [ref=e136] [cursor=pointer]:
+        - /url: /configuracoes
+        - img [ref=e138]
+        - generic [ref=e141]: Configuracoes
+  - main [ref=e143]:
+    - generic [ref=e144]:
+      - generic [ref=e145]:
+        - heading "Controle Financeiro de Visual QA" [level=1] [ref=e146]:
+          - strong [ref=e147]: Controle Financeiro
+          - text: de Visual QA
+        - generic [ref=e148]:
+          - button [ref=e149] [cursor=pointer]:
+            - img [ref=e150]
+          - button [ref=e153] [cursor=pointer]:
+            - img [ref=e154]
+          - generic [ref=e156]:
+            - generic [ref=e157]: Mar/26
+            - generic [ref=e158]: ▾
+            - textbox "Mar/26" [ref=e159]: 2026-03
+      - generic [ref=e160]:
+        - button "Gerais" [ref=e161] [cursor=pointer]
+        - button "Ganhos" [ref=e162] [cursor=pointer]
+        - button "Fixas" [ref=e163] [cursor=pointer]
+        - button "Variaveis" [ref=e164] [cursor=pointer]
+        - button "Dividas" [ref=e165] [cursor=pointer]
+        - button "Economias" [ref=e166] [cursor=pointer]
+      - generic [ref=e167]:
+        - generic [ref=e168]:
+          - heading "Extrato Geral" [level=2] [ref=e169]
+          - generic [ref=e170]:
+            - button "Editar colunas" [ref=e171] [cursor=pointer]:
+              - img [ref=e172]
+            - button "Filtrar por" [ref=e175] [cursor=pointer]:
+              - img [ref=e176]
+              - generic [ref=e178]: Filtrar por
+        - generic [ref=e180]:
+          - heading "11 de março de 2026" [level=3] [ref=e181]
+          - article [ref=e183]:
+            - generic [ref=e184]:
+              - strong [ref=e185]: Teste renda
+              - paragraph [ref=e186]: Ganhos
+            - strong [ref=e187]: +R$ 10.000,00

@@ -1,0 +1,31 @@
+{
+  "name": "planner",
+  "private": true,
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22",
+    "pnpm": ">=10"
+  },
+  "packageManager": "pnpm@10.28.2",
+  "scripts": {
+    "dev": "turbo dev",
+    "dev:web": "pnpm --filter web dev",
+    "dev:backend": "pnpm --filter backend dev",
+    "dev:bg": "bash scripts/dev-bg.sh start",
+    "dev:bg:stop": "bash scripts/dev-bg.sh stop",
+    "dev:bg:restart": "bash scripts/dev-bg.sh restart",
+    "dev:bg:status": "bash scripts/dev-bg.sh status",
+    "dev:bg:logs": "bash scripts/dev-bg.sh logs",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "test": "turbo test"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.9.2"
+  }
+}
